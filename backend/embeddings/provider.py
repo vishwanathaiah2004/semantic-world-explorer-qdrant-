@@ -1,4 +1,4 @@
-from abc import ABC, abstractmethod
+from abc import ABC, abstractmethod  
 import google.generativeai as genai
 from config import settings
 import numpy as np
